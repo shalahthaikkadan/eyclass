@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let student={
+            name:"Ravi",
+            age:20,
+        };
+        console.log(student)
+        // read name of the student with dot notation
+        console.log(student.name)
+        // Access age of the student with bracket notation
+        console.log(student["age"])
+        // Update the age of the student
+        student.age=21
+        console.log(student.age)
+        console.log(student.age=23)
+        // adding new key value pair
+        student.address="delhi"
+        console.log(student)
+        console.log(student.address)
+        student.isPresent=true
+        console.log(student)
+        // deleting existing key-value pair
+        delete student.isPresent
+        console.log(student)
+        console.log(student.isPresent)
+    </script>
+    
+</head>
+<body>
+
+</body>
+</html>
